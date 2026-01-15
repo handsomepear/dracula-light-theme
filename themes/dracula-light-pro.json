@@ -1,0 +1,237 @@
+{
+  "name": "Dracula Light Pro (Alucard)",
+  "type": "light",
+  "colors": {
+    "editor.background": "#F5F5F5",
+    "editor.foreground": "#1F1F1F",
+
+    "editor.selectionBackground": "#CFCFDE",
+    "editor.inactiveSelectionBackground": "#DADAEA",
+    "editor.selectionHighlightBackground": "#DCDEEF",
+
+    "editor.lineHighlightBackground": "#DCDEEF",
+    "editorCursor.foreground": "#1F1F1F",
+
+    "editorLineNumber.foreground": "#635D97",
+    "editorLineNumber.activeForeground": "#1F1F1F",
+
+    "editorIndentGuide.background": "#C9C7E8",
+    "editorIndentGuide.activeBackground": "#A8A3D6",
+
+    "editorBracketMatch.background": "#E6E7F5",
+    "editorBracketMatch.border": "#644AC9",
+
+    "editor.findMatchBackground": "#036A96",
+    "editor.findMatchHighlightBackground": "#A3CBE0",
+
+    "editorError.foreground": "#CB3A2A",
+    "editorWarning.foreground": "#A34D14",
+
+    "diffEditor.insertedTextBackground": "#DFF1DC",
+    "diffEditor.removedTextBackground": "#F4D6D6",
+
+    "editorGutter.background": "#F5F5F5",
+
+    "sideBar.background": "#F0F0F0",
+    "sideBar.foreground": "#1F1F1F",
+    "sideBar.border": "#D8D8D8",
+    "sideBarTitle.foreground": "#6B6B6B",
+    "sideBarSectionHeader.background": "#E5E5E5",
+    "sideBarSectionHeader.foreground": "#1F1F1F",
+
+    "statusBar.background": "#F0F0F0",
+    "statusBar.foreground": "#1F1F1F",
+    "statusBar.border": "#D8D8D8",
+    "statusBar.noFolderBackground": "#E5E5E5",
+    "statusBar.debuggingBackground": "#644AC9",
+    "statusBar.debuggingForeground": "#F5F5F5",
+
+    "panel.background": "#E8E8E8",
+    "panel.border": "#D8D8D8",
+    "panelTitle.activeBorder": "#644AC9",
+    "panelTitle.activeForeground": "#1F1F1F",
+    "panelTitle.inactiveForeground": "#635D97",
+
+    "activityBar.background": "#F0F0F0",
+    "activityBar.foreground": "#1F1F1F",
+    "activityBar.inactiveForeground": "#6B6B6B",
+    "activityBar.border": "#D8D8D8",
+    "activityBarBadge.background": "#644AC9",
+    "activityBarBadge.foreground": "#F5F5F5",
+
+    "terminal.background": "#F5F5F5",
+    "terminal.foreground": "#1F1F1F",
+    "terminal.tab.activeBorder": "#644AC9",
+    "terminalCommandDecoration.defaultBackground": "#D8D8D8",
+    "terminalCommandDecoration.successBackground": "#0D6125",
+    "terminalCommandDecoration.errorBackground": "#CB3A2A",
+    "terminal.ansiBlack": "#3D3D3D",
+    "terminal.ansiBlue": "#036A96",
+    "terminal.ansiBrightBlack": "#635D97",
+    "terminal.ansiBrightBlue": "#1C7BA8",
+    "terminal.ansiBrightCyan": "#2DA097",
+    "terminal.ansiBrightGreen": "#157B32",
+    "terminal.ansiBrightMagenta": "#7C4AC9",
+    "terminal.ansiBrightRed": "#E04236",
+    "terminal.ansiBrightWhite": "#F5F5F5",
+    "terminal.ansiBrightYellow": "#A66815",
+    "terminal.ansiCyan": "#228A7E",
+    "terminal.ansiGreen": "#0D6125",
+    "terminal.ansiMagenta": "#644AC9",
+    "terminal.ansiRed": "#CB3A2A",
+    "terminal.ansiWhite": "#EBEBF0",
+    "terminal.ansiYellow": "#836E15",
+    "terminal.selectionBackground": "#CFCFDE",
+    "terminalCursor.background": "#F5F5F5",
+    "terminalCursor.foreground": "#1F1F1F"
+  },
+
+  "tokenColors": [
+    {
+      "name": "Comment",
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": {
+        "foreground": "#635D97"
+      }
+    },
+    {
+      "name": "String",
+      "scope": "string",
+      "settings": {
+        "foreground": "#836E15"
+      }
+    },
+    {
+      "name": "Number",
+      "scope": "constant.numeric",
+      "settings": {
+        "foreground": "#644AC9"
+      }
+    },
+    {
+      "name": "Built-in constant",
+      "scope": "constant.language",
+      "settings": {
+        "foreground": "#644AC9",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Keyword",
+      "scope": [
+        "keyword",
+        "keyword.operator",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#A3134D"
+      }
+    },
+    {
+      "name": "Type / Class",
+      "scope": [
+        "entity.name.type",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#036A96",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Function",
+      "scope": [
+        "entity.name.function",
+        "variable.function"
+      ],
+      "settings": {
+        "foreground": "#14720A"
+      }
+    },
+    {
+      "name": "Function Parameter",
+      "scope": "variable.parameter",
+      "settings": {
+        "foreground": "#A34D14"
+      }
+    },
+    {
+      "name": "Variable / Member",
+      "scope": [
+        "variable",
+        "variable.member"
+      ],
+      "settings": {
+        "foreground": "#1F1F1F"
+      }
+    },
+    {
+      "name": "Tag",
+      "scope": "entity.name.tag",
+      "settings": {
+        "foreground": "#A3134D"
+      }
+    },
+    {
+      "name": "Tag Attribute",
+      "scope": "entity.other.attribute-name",
+      "settings": {
+        "foreground": "#14720A"
+      }
+    },
+    {
+      "name": "Markup Heading",
+      "scope": "markup.heading",
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#644AC9"
+      }
+    },
+    {
+      "name": "Markup Link",
+      "scope": [
+        "markup.underline.link",
+        "string.other.link"
+      ],
+      "settings": {
+        "foreground": "#036A96"
+      }
+    },
+    {
+      "name": "Markup Code",
+      "scope": [
+        "markup.raw",
+        "markup.inline.raw"
+      ],
+      "settings": {
+        "foreground": "#14720A"
+      }
+    },
+    {
+      "name": "Diff Deleted",
+      "scope": "markup.deleted",
+      "settings": {
+        "foreground": "#A3134D",
+        "background": "#F4D6D6"
+      }
+    },
+    {
+      "name": "Diff Inserted",
+      "scope": "markup.inserted",
+      "settings": {
+        "foreground": "#14720A",
+        "background": "#DFF1DC"
+      }
+    },
+    {
+      "name": "Invalid",
+      "scope": "invalid",
+      "settings": {
+        "foreground": "#1F1F1F",
+        "background": "#F0C9D8"
+      }
+    }
+  ]
+}
+
